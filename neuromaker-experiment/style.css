@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    width: 350px;
+    padding: 30px;
+    border: 1px solid black;
+    text-align: center;
+}
+
+input, button {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+button {
+    cursor: pointer;
+}
+
+#question {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+#answer {
+    text-align: center;
+}
+
+#timer {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+[hidden] {
+    display: none !important;
+}
